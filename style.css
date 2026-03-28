@@ -1,0 +1,304 @@
+/* RESET DASAR
+   Menghilangkan margin/padding bawaan browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* WARNA DASAR + BACKGROUND GRADIENT MODERN */
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(0, 0, 0, 0.3); /* transparan elegan */
+  backdrop-filter: blur(10px); /* efek glass */
+  position: sticky;
+ top: -20px; /* sedikit naik untuk efek melayang */
+  z-index: 100;
+  border-radius: 30px;
+  margin-right: 10px;
+   margin-left: 10px;
+   margin-top: -23px;
+}
+
+/* CONTAINER NAV */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+/* JUDUL NAV */
+.nav-container h1 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* MENU NAV */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+/* LINK NAV */
+.nav-link {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* ANIMASI GARIS BAWAH */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00f7ff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+/* HOVER LINK */
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* SECTION 1 (HEADER UTAMA) */
+.container1 {
+  text-align: center;
+  padding: 100px 20px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* JUDUL BESAR */
+.container1 h2 {
+  font-size: 2.5rem;
+}
+
+/* SECTION 2 (ISI KONTEN) */
+.container2 {
+  background: rgba(255, 255, 255, 0.1); /* glass effect */
+  margin: 30px;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  animation: slideUp 1.5s ease;
+}
+
+/* SPASI ANTAR TEKS */
+.container2 h3 {
+  margin-top: 20px;
+  color: #00f7ff;
+}
+
+.container2 p {
+  margin-top: 10px;
+}
+
+/* BAGIAN KARYA */
+.karya {
+  padding: 30px;
+  text-align: center;
+background: rgba(0, 0, 0, 0.3); /* transparan elegan */
+  backdrop-filter: blur(10px); /* efek glass */
+  border-radius: 20px;
+  display: inline-block;
+  position: relative;
+
+}
+
+/* GRID GAMBAR */
+.karya a {
+  display: inline-block;
+  margin: 10px;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+ 
+}
+
+/* GAMBAR (TETAP NORMAL SESUAI PERMINTAAN) */
+.karya img {
+  width: 200px;
+  height: 200px;
+  transition: transform 0.4s ease;
+  display: inline-block;
+  
+}
+
+.label{
+    position: absolute;
+  left: 0;
+    top: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3); /* transparan elegan */
+  backdrop-filter: blur(10px); /* efek glass */
+    color: white;
+    
+    border-radius: 5px;
+width: 100%;
+pointer-events: none;
+}
+
+.label:hover {
+ backdrop-filter: blur(1px); /* efek glass */
+ pointer-events: 
+ auto;
+}
+
+/* HOVER GAMBAR */
+.karya img:hover {
+  transform: scale(1.1); /* zoom halus */
+}
+
+/* ANIMASI FADE IN */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ANIMASI SLIDE UP */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   HILANGKAN SCROLLBAR
+   ========================= */
+
+/* Untuk Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Untuk Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* Pastikan tetap bisa scroll */
+body {
+  overflow-y: scroll;
+}
+
+/* =========================
+   FOOTER STYLE
+   ========================= */
+
+.footer {
+  background: rgba(0, 0, 0, 0.4); /* transparan elegan */
+  backdrop-filter: blur(10px); /* efek glass */
+  margin-top: 50px;
+  padding: 30px 20px;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+  border-radius: 30px;
+}
+
+/* CONTAINER FOOTER */
+.footer-container h2 {
+  margin-bottom: 10px;
+}
+
+/* TEKS */
+.footer-container p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  opacity: 0.8;
+}
+
+/* SOSIAL MEDIA */
+.socials a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #00f7ff;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* EFEK HOVER */
+.socials a:hover {
+  color: white;
+}
+
+/* GARIS ANIMASI */
+.socials a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00f7ff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.socials a:hover::after {
+  width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px;
+  }
+
+  .socials a {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+
+/* RESPONSIVE (HP) */
+@media (max-width: 768px) {
+.navbar{
+    margin-top: -0px;
+}
+
+  .nav-container {
+    flex-direction: column;
+  }
+
+  .nav-menu {
+    margin-top: 10px;
+  }
+
+  .container1 h2 {
+    font-size: 2rem;
+  }
+.karya {
+    padding: 20px;
+      width: 250px;
+  margin-left: 25px;
+   
+  }
+  .karya img {
+    width: 80px;
+    height: 80px;
+   
+  }
+}
